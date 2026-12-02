@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Rohit Jambhale">
+  <meta name="theme-color" content="#111111">
+  <title>Selected Project | Rohit Jambhale</title>
+  <link rel="shortcut icon" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/animate.css">
+  <link rel="stylesheet" href="assets/css/main.css?v=12">
+</head>
+<body class="work-detail-page">
+  <header class="global-header header-layout1">
+    <div class="sticky-wrapper"><div class="container"><div class="menu-area">
+      <div class="row align-items-center justify-content-between pt-xl-30 pb-xl-30">
+        <div class="col-auto"><a href="index.html#home" class="header__logo"><span class="wordmark">ROHIT</span></a></div>
+        <div class="col-auto d-none d-md-block"><nav class="main-menu1"><ul class="menu-nav">
+          <li><a href="index.html#home">Home</a></li><li><a href="index.html#works">Selected Works</a></li><li><a href="index.html#experience">Experience</a></li>
+        </ul></nav></div>
+        <div class="col-auto"><a href="index.html#contact" class="header1__button">LET’S CONNECT <span><img src="assets/images/icon/heroArrowBtn1_1.svg" alt=""></span></a></div>
+      </div>
+    </div></div></div>
+  </header>
+  <main>
+    <section class="work-detail-hero section-padding">
+      <div class="container">
+        <a class="work-back" href="index.html#works">← Selected works</a>
+        <p class="work-eyebrow" id="project-category"></p>
+        <h1 id="project-title"></h1>
+        <p class="work-intro" id="project-summary"></p>
+        <div class="work-facts" id="project-facts"></div>
+        <div class="work-project-links" id="project-links"></div>
+      </div>
+    </section>
+    <section class="work-story section-padding pt-0">
+      <div class="container">
+        <div class="work-story-heading"><span>THE WORK</span><h2 id="story-heading"></h2></div>
+        <div class="work-process">
+          <article><span>THE BRIEF</span><p id="project-brief"></p></article>
+          <article><span>DESIGN APPROACH</span><p id="project-approach"></p></article>
+        </div>
+        <p class="work-story-copy" id="project-description"></p>
+        <div class="work-gallery-intro"><span>PROJECTS IN THIS CATEGORY</span><p id="gallery-intro"></p></div>
+        <div class="work-gallery" id="project-gallery"></div>
+        <section class="work-video-section" id="video-section" hidden><h2>VIDEO WORK</h2><div class="work-video-grid" id="project-videos"></div></section>
+        <a class="work-back work-back-bottom" href="index.html#works">← Back to all selected work</a>
+      </div>
+    </section>
+  </main>
+  <footer class="work-detail-footer"><div class="container"><a href="index.html#home" class="wordmark">ROHIT</a><span>Graphic designer · Thane, India</span><a href="mailto:rohitj.bettercom@gmail.com">Get in touch ↗</a></div></footer>
+  <script>
+  const projects = {
+    'brand-identity': {
+      title: 'DigiDhan — Brand Identity', category: 'BRAND IDENTITY / LOGO DESIGN', client: 'DigiDhan', role: 'Logo and app identity', focus: 'Digital gold',
+      summary: 'Brand and title identity visuals shaped to make each name recognisable across its intended use.',
+      brief: 'Create distinctive identity artwork for a digital-gold brand and entertainment titles, with each name easy to recognise at a glance.',
+      approach: 'Use a focused logo treatment for DigiDhan and expressive title lettering for screen projects, keeping the identity as the visual anchor.',
+      description: 'This selection brings together a digital-gold identity and two entertainment title treatments. The examples show how identity work shifts from a compact brand mark to expressive title artwork depending on the project.',
+      galleryIntro: 'The final image is the Lakshya title treatment, showing the screen-title direction alongside the brand mark and Maati title artwork.',
+      images: [['assets/images/portfolio/portfolio-brand-identity.png','DigiDhan — digital-gold brand mark'],['assets/images/portfolio/branding-maati-title.png','Maati Se Bandhi Dor — title identity artwork'],['assets/images/portfolio/branding-lakshya-title.png','Lakshya — final selected title artwork']]
+    },
+    'fintech-campaigns': {
+      title: 'InstaLaxmi — Digital Gold Campaigns', category: 'FINTECH / CAMPAIGN DESIGN', client: 'InstaLaxmi', role: 'Campaign design and video editing', focus: 'Digital gold platform',
+      summary: 'Digital-gold campaign visuals that explain the product and support everyday social communication.',
+      brief: 'Make digital-gold saving approachable for jewellers and customers through clear product-led campaign creatives.',
+      approach: 'Bring the gold product imagery and app context forward, then adapt the message for promotional and social placements. Video edits supported the campaign content.',
+      description: 'The work includes campaign design and video editing for InstaLaxmi, shaped around daily business requirements and adapted for digital use.',
+      galleryIntro: 'The last image adds a related digital-gold identity example, giving context to the visual language used across fintech campaign work.',
+      images: [['assets/images/portfolio/portfolio-fintech-campaign.jpg','InstaLaxmi — digital-gold campaign visual'],['assets/images/portfolio/fintech-instalaxmi-app-campaign.jpg','InstaLaxmi — app-focused campaign creative'],['assets/images/portfolio/portfolio-brand-identity.png','Related addition — DigiDhan digital-gold identity']]
+    },
+    'social-media': {
+      title: 'Social & Broadcast Campaigns', category: 'SOCIAL MEDIA / BROADCAST', client: 'Entertainment campaigns', role: 'Social and channel adaptations', focus: 'Digital placements',
+      summary: 'Entertainment campaign artwork adapted for social, messaging and broadcast-related placements.',
+      brief: 'Keep campaign titles and key visuals clear while preparing artwork for the different sizes and placements used by audiences.',
+      approach: 'Rework the composition for each channel while maintaining the campaign’s recognisable title, imagery and reading order.',
+      description: 'Selected social and broadcast adaptations include entertainment title artwork and messaging placements. The work focuses on carrying the campaign idea consistently across formats.',
+      galleryIntro: 'The final image is a WhatsApp placement, included to show how the campaign artwork was carried into direct messaging.',
+      images: [['assets/images/portfolio/portfolio-social-campaign.png','Entertainment — social campaign cover artwork'],['assets/images/portfolio/social-lakshya-facebook.png','Lakshya — Facebook cover adaptation'],['assets/images/portfolio/social-spotlight-whatsapp.png','Spotlight — final WhatsApp campaign adaptation']]
+    },
+    'packaging-print': {
+      title: 'Sanjeevani Spices — Packaging & Print', category: 'PACKAGING / PRINT', client: 'Sanjeevani Spices', role: 'Product and print design', focus: 'Food and beverage',
+      summary: 'Food packaging and print artwork designed to present the product clearly across a spice range.',
+      brief: 'Make the spice name, product type and pack identity easy to identify on individual packs and in the wider range.',
+      approach: 'Use product imagery, bold flavour naming and a consistent pack structure so individual variants remain distinct while belonging to one range.',
+      description: 'Selected Sanjeevani Spices packaging and print visuals include individual product packs and a range presentation prepared for print.',
+      galleryIntro: 'The final image focuses on the Lasun Masala pack, showing the individual product treatment within the broader range.',
+      images: [['assets/images/portfolio/portfolio-packaging-print.png','Sanjeevani — Kanda Lasun product pack'],['assets/images/portfolio/packaging-sanjeevani-range.png','Sanjeevani — full product range presentation'],['assets/images/portfolio/packaging-lasun-masala.png','Lasun Masala — final individual pack design']]
+    },
+    'digital-advertising': {
+      title: 'Tata Play — Digital Campaign Adaptations', category: 'DIGITAL ADVERTISING / ADAPTATIONS', client: 'Tata Play', role: 'Campaign adaptation', focus: 'Sports and entertainment',
+      summary: 'Digital campaign banners and adaptations for sports and entertainment promotions.',
+      brief: 'Prepare campaign artwork for online placements while retaining the essential title, offer or event information and key visual.',
+      approach: 'Recompose the assets for landscape and promotional formats, keeping the message hierarchy and campaign imagery legible.',
+      description: 'This selection brings together sports and entertainment digital advertising adaptations. Layout and emphasis are adjusted for each campaign format.',
+      galleryIntro: 'The final image adds the Salaar promotional creative, extending the selection from sports banners to entertainment campaign artwork.',
+      images: [['assets/images/portfolio/portfolio-digital-advertising.png','Tata Play — T20 World Cup digital banner'],['assets/images/portfolio/digital-tataplay-eom-landscape.png','Tata Play — Extra-Ordinary Man landscape adaptation'],['assets/images/portfolio/digital-salaar-promo.png','Salaar — final entertainment campaign addition']]
+    },
+    'ui-visual-design': {
+      title: 'InstaLaxmi — Digital Gold App & Admin UI', category: 'UI VISUAL DESIGN / APP GRAPHICS', client: 'InstaLaxmi', role: 'UI design, creative and developer handoff', focus: 'Customer app and admin app',
+      summary: 'Customer and admin app experiences for a digital-gold platform, supported by campaign content and ongoing product improvements.',
+      brief: 'Make balances, metal options, account activity and gold redemption clear and easy to navigate in a mobile app.',
+      approach: 'Build a consistent navy interface with gold-led actions, then organize the screens around account overview, holdings, metal selection and redemption status. Share the Figma flow with developers and refine it against everyday customer needs.',
+      description: 'The customer app work covers a multi-screen digital-gold journey, including account and holdings views, metal options, redemption and transaction history. I translate daily requirements into UI updates, share Figma handoffs and work with the development team through implementation and iteration. For InstaLaxmi, I also support the admin app experience and its content workflow, including campaign creatives and story publishing, alongside social posts, festive content, videos and print requirements.',
+      galleryIntro: 'Customer app screens from the Figma design sit alongside public Insta Admin listing artwork showing the admin dashboard, notification publishing and order management. The Play Store and Figma links open the live references.',
+      figma: 'https://www.figma.com/design/nt754WKUekrawKP9HplaDB/Mobile-App-Design--Community-',
+      playStore: 'https://play.google.com/store/apps/details?id=com.instalaxmi.admin&hl=en_IN',
+      images: [['assets/images/portfolio/portfolio-ui-app.png','InstaLaxmi — customer app home and account overview'],['assets/images/portfolio/ui-instalaxmi-activity.png','InstaLaxmi — activity and holdings screen'],['assets/images/portfolio/ui-instalaxmi-details.png','InstaLaxmi — product detail and action screen'],['assets/images/portfolio/instalaxmi-admin-dashboard.webp','Insta Admin — dashboard and holdings overview (Google Play listing)'],['assets/images/portfolio/instalaxmi-admin-login.webp','Insta Admin — app access and login screen (Google Play listing)'],['assets/images/portfolio/instalaxmi-admin-notifications.webp','Insta Admin — scheduled and bulk notification publishing (Google Play listing)'],['assets/images/portfolio/instalaxmi-admin-orders.webp','Insta Admin — sell and redeem order management (Google Play listing)']]
+    }
+  };
+  const fallback = projects['brand-identity'];
+  const projectKey = new URLSearchParams(location.search).get('project');
+  const project = projects[projectKey] || fallback;
+  if (projectKey === 'ui-visual-design') document.getElementById('project-gallery').classList.add('work-gallery--ui');
+  if (projectKey === 'brand-identity') document.getElementById('project-gallery').classList.add('work-gallery--identity');
+  document.title = project.title + ' | Rohit Jambhale';
+  document.getElementById('project-category').textContent = project.category;
+  document.getElementById('project-title').textContent = project.title;
+  document.getElementById('project-summary').textContent = project.summary;
+  document.getElementById('story-heading').textContent = 'Brief, design and delivery';
+  document.getElementById('project-brief').textContent = project.brief;
+  document.getElementById('project-approach').textContent = project.approach;
+  document.getElementById('project-description').textContent = project.description;
+  document.getElementById('gallery-intro').textContent = project.galleryIntro;
+  document.getElementById('project-facts').innerHTML = [['CLIENT',project.client],['ROLE',project.role],['FOCUS',project.focus]].map(([label,value])=>`<div class="work-fact"><span>${label}</span><strong>${value}</strong></div>`).join('');
+  if (project.figma || project.playStore) document.getElementById('project-links').innerHTML = [project.figma ? `<a href="${project.figma}" target="_blank" rel="noopener noreferrer">VIEW THE FIGMA APP UI <span aria-hidden="true">↗</span></a>` : '', project.playStore ? `<a href="${project.playStore}" target="_blank" rel="noopener noreferrer">VIEW INSTA ADMIN ON GOOGLE PLAY <span aria-hidden="true">↗</span></a>` : ''].filter(Boolean).join('');
+  document.getElementById('project-gallery').innerHTML = project.images.map(([src,alt],i)=>`<article class="work-case-card"><figure class="work-gallery-item"><img src="${src}" alt="${alt}" loading="lazy"><figcaption><span>PROJECT ${String(i+1).padStart(2,'0')}</span>${alt}</figcaption></figure><div class="work-case-notes"><span>BRIEF</span><p>${project.brief}</p><span>DESIGN CONTRIBUTION</span><p>${project.approach}</p></div></article>`).join('');
+  if (project.videos && project.videos.length) { const videoSection=document.getElementById('video-section'); videoSection.hidden=false; document.getElementById('project-videos').innerHTML=project.videos.map(({src,title,brief})=>`<article class="work-video-card"><video controls preload="metadata" playsinline src="${src}"></video><h3>${title}</h3><p>${brief}</p></article>`).join(''); }
+  </script>
+</body>
+</html>
+
+
+
